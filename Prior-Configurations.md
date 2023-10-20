@@ -1,0 +1,1 @@
+This page details our previous deployment configurations and provides some guidance or direction for admins interested in alternate deployment strategies.
