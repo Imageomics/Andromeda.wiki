@@ -19,7 +19,7 @@ docker container run --env-file .env -p 7860:7860 andromeda
 
 5. Prepare a simple Dockerfile in a Hugging Face Space. For example:
 ```Dockerfile
-FROM ghcr.io/Imageomics/Andromeda:latest
+FROM ghcr.io/imageomics/andromeda:latest
 ```
 
 If you are interested in running your own QUEST-like class with your own satellite data CSV, you could create a few line Dockerfile, add your CSV, and host your own version Andromeda on your HF account.
