@@ -2,7 +2,8 @@
 
 ## All you need to work with Andromeda is...
 - An internet browser (this can be to access [our running instance](https://huggingface.co/spaces/imageomics/Andromeda) or to run your own: as explained [here](https://github.com/Imageomics/Andromeda/blob/main/README.md#development) or using the [Docker Container](https://github.com/Imageomics/Andromeda/pkgs/container/andromeda)).
-- A CSV with continuous, quantitative data and at least one column with values unique across the dataset (this will be the label for the points).
+- A CSV with continuous, quantitative data, and at least one column with values unique across the dataset (this will be the label for the points).
+  - Note that non-numeric columns (other than label and URL values) will be dropped.
 - [optional] URLs for all images identified in the CSV to display images next to the labels.
 
 Sample CSVs are available under the [`datasets/`](https://github.com/Imageomics/Andromeda/tree/main/datasets) directory. Alternatively, a CSV can be retrieved from the "Fetch Data" Tab using an iNaturalist username with public observations. This also allows for direct integration of [`latloncover`](https://github.com/Imageomics/LatLonCover), which can be used to add landcover information to any CSV with columns indicating latitude and longitude of observations.
