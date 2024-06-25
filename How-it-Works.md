@@ -1,0 +1,25 @@
+# Using Andromeda
+
+## Getting Started
+
+### All you need to work with Andromeda is...
+- An internet browser (this can be to access [our running instance](https://huggingface.co/spaces/imageomics/Andromeda) or to run your own: as explained [here](https://github.com/Imageomics/Andromeda/blob/main/README.md#development) or using the [Docker Container](https://github.com/Imageomics/Andromeda/pkgs/container/andromeda)).
+- A CSV with continuous, quantitative data and at least one column with values unique across the dataset (this will be the label for the points).
+- [optional] URLs for all images identified in the CSV to display images next to the labels.
+
+Sample CSVs are available under the [`datasets/`](https://github.com/Imageomics/Andromeda/tree/main/datasets) directory. Alternatively, a CSV can be retrieved from the "Fetch Data" Tab using an iNaturalist username with public observations. This also allows for direct integration of [`latloncover`](https://github.com/Imageomics/LatLonCover), which can be used to add landcover information to any CSV with columns indicating latitude and longitude of observations.
+
+<img width="725" alt="latLonCover_cropped" src="https://github.com/Imageomics/Andromeda/assets/38985481/27a3d231-de89-4201-adfc-e578ca05f471">
+
+
+### Interacting with Andromeda UI:
+- Navigate to the Andromeda instance.
+- Click “Choose File”, select your CSV, and click “Upload CSV”: 
+<img width="573" alt="androm20Website_cropped" src="https://github.com/Imageomics/Andromeda/assets/38985481/f4c5d9c9-8abf-432e-b585-01e3c5717360">
+
+- Select the desired columns, and click “Visualize Data”.
+<img width="602" alt="androm20Input_cropped" src="https://github.com/Imageomics/Andromeda/assets/38985481/df009c5a-7dd6-4ae0-a1d0-d66ac18cd1b6">
+
+- Explore your data: regroup points or adjust the sliders to see how it impacts the projection. Be sure to select "Apply Moved Observations" or "Apply Slider Weights", respectively, to apply the adjustments to the entire dataset.
+
+<img width="926" alt="androm20WithImages_cropped" src="https://github.com/Imageomics/Andromeda/assets/38985481/7e9b477f-cc58-46a4-887a-9a25a1b9f01a">
